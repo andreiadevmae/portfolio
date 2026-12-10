@@ -1,14 +1,21 @@
-body{background-color: #faf7f2;
-color: #2c221E;
-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-margin:0}
 
-header{
-display: flex;
-justify-content: space-between;
-align-items: center;    
-padding: 20px 40px;
+body {
+     background-color: #332513;  
+    color: #f3ede4; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
 }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #b47808a4;
+}
+
 nav ul {
     display: flex;
     list-style: none;
@@ -16,54 +23,66 @@ nav ul {
     margin: 0;
     padding: 0;
 }
-nav a{
+
+nav a {
     text-decoration: none;
-    color: #2c221E;
-    font-weight: 500;transition: opacity 0.3s;
+    color:#FFFFFF ;
+    font-weight: 500;
+    transition: opacity 0.3s;
 }
 
-nav a:hover{ opacity: 0.6;}
+nav a:hover {
+    opacity: 0.6;
+}
 
-    header{
-        border-bottom: 1px solid #c39032;
-    }
-        main{
-            max-width: 800px;
-            margin: 48px auto;
-            padding:0 24px ;
-        
-        } 
+main {
+    max-width: 800px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
 
-        h2{font-size: 24px;
-        margin-bottom: 16px;
-    }
+h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #ffff;
+}
 
-    p{
-        line-height:1.6;
-        margin-bottom: 16px;
-    }
+p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
 section {
     margin-bottom: 48px;
 }
 
 .projeto-card {
-    background-color: #ffffff;
-    border: 1px solid #e5dfd5;
-    border-left: 4px solid #c39032;
+    background-color:#32271e ;
+    border: 1px solid #624839;
+    border-left: 4px solid #b27417;
     border-radius: 8px;
     padding: 20px 24px;
     margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(75, 55, 27, 0.786);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projeto-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(44, 34, 30, 0.1);
 }
 
 .projeto-card h3 {
     margin-top: 0;
     margin-bottom: 8px;
     font-size: 18px;
-    color: #2c221E;
+    color: #dbd7d1;
+    
 }
 
 .projeto-card p {
     margin-bottom: 0;
+    color: #fff;
 }
 
 #contato ul {
@@ -77,18 +96,28 @@ section {
 #contato a {
     display: inline-block;
     text-decoration: none;
-    color: #faf7f2;
-    background-color: #2c221E;
+    color: #181412;
+    background-color: #c39032;
     padding: 10px 20px;
     border-radius: 6px;
     font-weight: 500;
-    transition: background-color 0.3s;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 #contato a:hover {
-    background-color: #c39032;
-    color: #2c221E;
+    background-color: #f5ede0;
+    color: #181412;
 }
-    
-   
 
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px;
+    }
+
+    main {
+        margin: 28px auto;
+        padding: 0 16px;
+    }
+}
